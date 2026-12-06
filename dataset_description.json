@@ -2,7 +2,7 @@
   "Name": "ChineseEEG-2:An EEG Dataset for Multimodal Semantic Alignment and Neural Decoding during Reading and Listening",
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "License": "CC0-1.0",
   "Authors": [
     "Sitong Chen",

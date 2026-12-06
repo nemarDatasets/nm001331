@@ -1,6 +1,6 @@
 {
   "TaskName": "reading",
-  "Manufacturer": "Brain Products",
+  "Manufacturer": "EGI",
   "PowerLineFrequency": 50,
   "SamplingFrequency": 250.0,
   "SoftwareFilters": "n/a",
@@ -15,7 +15,7 @@
   "EMGChannelCount": 0,
   "MiscChannelCount": 0,
   "TriggerChannelCount": 0,
-  "ManufacturersModelName": "actiCHamp",
+  "ManufacturersModelName": "HydroCel Geodesic Sensor Net 128",
   "InstitutionName": "University of Macau",
   "HardwareFilters": "n/a"
 }

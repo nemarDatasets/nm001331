@@ -1,2 +1,5 @@
+1.0.1 2026-12-06
+  - Corrected Manufacturer ("EGI") and ManufacturersModelName ("HydroCel Geodesic Sensor Net 128") across all 427 *_eeg.json sidecars per Chen et al. (2026), and reconciled README.md header-measured recording hours (46.5335 h across 427 raw runs vs ~32.4 h trimmed formal narration) and dual sampling rates (1000 Hz across 283 task-lis runs vs 250 Hz across 144 task-reading runs).
+
 1.0.0 2026-12-06
   - Initial unified BIDS-EEG curation of ChineseEEG-2 (ScienceDB 10.57760/sciencedb.20611 V2; 12 participants across Passive Listening [sub-01..sub-08] and Reading Aloud [sub-f1..sub-m2], 427 runs of high-density BrainVision EEG with CapTrak 3D coordinates).
