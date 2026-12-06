@@ -1,0 +1,95 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Sitong Chen": {
+      "orcid": "0009-0000-3472-1728"
+    },
+    "Beiqianyi Li": {},
+    "Cuilin He": {},
+    "Dongyang Li": {},
+    "Mingyang Wu": {},
+    "Xinke Shen": {
+      "orcid": "0000-0001-8531-5033"
+    },
+    "Song Wang": {},
+    "Xuetao Wei": {},
+    "Xindi Wang": {},
+    "Haiyan Wu": {
+      "orcid": "0000-0001-8869-6636"
+    },
+    "Quanying Liu": {
+      "orcid": "0000-0002-2501-7656"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.57760/sciencedb.20611",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-025-06466-8",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001331",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001331",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "ChineseEEG-2:An EEG Dataset for Multimodal Semantic Alignment and Neural Decoding during Reading and Listening",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "56.27 GB (856 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "ChineseEEG-2 is a high-density scalp EEG dataset from 12 healthy native Chinese-speaking adults recorded during naturalistic Passive Listening and Reading Aloud of two complete Chinese literary works (The Little Prince and Garnett Dream). It comprises 427 long-form runs (about 32.4 hours in total) with individually digitized 3D electrode coordinates and synchronized passage and chapter event markers. The dataset is intended for multimodal semantic alignment and neural decoding research on language reading and listening.",
+  "methods_description": "BrainVision high-density scalp EEG was recorded with Brain Products CapTrak 3D digitized electrode positions. Eight participants performed passive listening and four performed reading aloud of two complete Chinese literary works, with about 3 hours of recording per participant. Acquisition dates and BrainVision comment blocks were scrubbed for de-identification.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "naturalistic language"
+    },
+    {
+      "term": "reading"
+    },
+    {
+      "term": "speech listening"
+    },
+    {
+      "term": "neural decoding"
+    },
+    {
+      "term": "Chinese"
+    }
+  ],
+  "source_hash": "c532d327794eba228fa5de92a0b03f6b52ed762edd4ce07afb30d25cd75a56ce"
+}
