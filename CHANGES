@@ -1,0 +1,2 @@
+1.0.0 2026-12-06
+  - Initial unified BIDS-EEG curation of ChineseEEG-2 (ScienceDB 10.57760/sciencedb.20611 V2; 12 participants across Passive Listening [sub-01..sub-08] and Reading Aloud [sub-f1..sub-m2], 427 runs of high-density BrainVision EEG with CapTrak 3D coordinates).

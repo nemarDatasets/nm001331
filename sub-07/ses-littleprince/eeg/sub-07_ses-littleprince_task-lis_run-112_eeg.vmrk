@@ -1,0 +1,71 @@
+Brain Vision Data Exchange Marker File, Version 1.0
+; Exported using pybv 0.7.5
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-07_ses-littleprince_task-lis_run-112_eeg.eeg
+
+[Marker Infos]
+; Each entry: Mk<Marker number>=<Type>,<Description>,<Position in data points>,
+;             <Size in data points>, <Channel number (0 = marker is related to all channels)>
+;             <Date (YYYYMMDDhhmmssuuuuuu)>
+; Fields are delimited by commas, some fields might be omitted (empty).
+; Commas in type or description text are coded as "\1".
+Mk1=Stimulus,S  1,1,1,0
+Mk2=Stimulus,S  4,4905,1,0
+Mk3=Stimulus,S  3,5153,1,0
+Mk4=Stimulus,S  4,5198,1,0
+Mk5=Stimulus,S  3,8169,1,0
+Mk6=Stimulus,S  4,8218,1,0
+Mk7=Stimulus,S  3,10185,1,0
+Mk8=Stimulus,S  4,10217,1,0
+Mk9=Stimulus,S  3,13923,1,0
+Mk10=Stimulus,S  4,13983,1,0
+Mk11=Stimulus,S  3,17422,1,0
+Mk12=Stimulus,S  4,17467,1,0
+Mk13=Stimulus,S  3,21925,1,0
+Mk14=Stimulus,S  4,21958,1,0
+Mk15=Stimulus,S  3,22670,1,0
+Mk16=Stimulus,S  4,22696,1,0
+Mk17=Stimulus,S  3,24673,1,0
+Mk18=Stimulus,S  4,24701,1,0
+Mk19=Stimulus,S  3,25422,1,0
+Mk20=Stimulus,S  4,25451,1,0
+Mk21=Stimulus,S  3,27670,1,0
+Mk22=Stimulus,S  4,27697,1,0
+Mk23=Stimulus,S  3,29669,1,0
+Mk24=Stimulus,S  4,29708,1,0
+Mk25=Stimulus,S  3,30670,1,0
+Mk26=Stimulus,S  4,30689,1,0
+Mk27=Stimulus,S  3,31669,1,0
+Mk28=Stimulus,S  4,31696,1,0
+Mk29=Stimulus,S  3,32669,1,0
+Mk30=Stimulus,S  4,32702,1,0
+Mk31=Stimulus,S  3,33675,1,0
+Mk32=Stimulus,S  4,33707,1,0
+Mk33=Stimulus,S  3,36424,1,0
+Mk34=Stimulus,S  4,36457,1,0
+Mk35=Stimulus,S  3,37921,1,0
+Mk36=Stimulus,S  4,37953,1,0
+Mk37=Stimulus,S  3,40169,1,0
+Mk38=Stimulus,S  4,40197,1,0
+Mk39=Stimulus,S  3,41922,1,0
+Mk40=Stimulus,S  4,41949,1,0
+Mk41=Stimulus,S  3,43170,1,0
+Mk42=Stimulus,S  4,43198,1,0
+Mk43=Stimulus,S  3,44925,1,0
+Mk44=Stimulus,S  4,44949,1,0
+Mk45=Stimulus,S  3,46670,1,0
+Mk46=Stimulus,S  4,46698,1,0
+Mk47=Stimulus,S  3,48426,1,0
+Mk48=Stimulus,S  4,48453,1,0
+Mk49=Stimulus,S  3,50169,1,0
+Mk50=Stimulus,S  4,50207,1,0
+Mk51=Stimulus,S  3,52670,1,0
+Mk52=Stimulus,S  4,52704,1,0
+Mk53=Stimulus,S  3,55178,1,0
+Mk54=Stimulus,S  4,55197,1,0
+Mk55=Stimulus,S  3,55926,1,0
+Mk56=Stimulus,S  4,55933,1,0
+Mk57=Stimulus,S  3,57670,1,0
+Mk58=Stimulus,S  2,93022,1,0

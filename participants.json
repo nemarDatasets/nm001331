@@ -1,0 +1,22 @@
+{
+  "sex": {
+    "Description": "Biological sex of participant",
+    "Levels": {
+      "F": "Female",
+      "M": "Male"
+    }
+  },
+  "handedness": {
+    "Description": "Dominant hand",
+    "Levels": {
+      "R": "Right-handed"
+    }
+  },
+  "task_cohort": {
+    "Description": "Assigned ChineseEEG-2 naturalistic language modality cohort",
+    "Levels": {
+      "passive_listening": "Passive Listening (PL) cohort (8 participants listening to audiobook narrations of The Little Prince and Garnett Dream)",
+      "reading_aloud": "Reading Aloud (RA) cohort (4 participants reading aloud passages from The Little Prince and Garnett Dream)"
+    }
+  }
+}

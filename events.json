@@ -1,0 +1,71 @@
+{
+  "onset": {
+    "Description": "Event onset in seconds relative to start of recording",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration in seconds",
+    "Units": "s",
+    "LongName": "Event duration"
+  },
+  "sample": {
+    "Description": "Event onset in integer samples",
+    "LongName": "Event sample"
+  },
+  "value": {
+    "Description": "Hardware/software marker value",
+    "LongName": "Event marker value",
+    "Levels": {
+      "1": "not documented upstream",
+      "2": "not documented upstream",
+      "3": "not documented upstream",
+      "4": "not documented upstream",
+      "5": "not documented upstream",
+      "6": "not documented upstream",
+      "7": "not documented upstream",
+      "8": "CH14",
+      "9": "ROWE",
+      "10": "ROWS"
+    }
+  },
+  "trial_type": {
+    "Description": "ChineseEEG-2 naturalistic reading/listening chapter and text-row trigger code",
+    "Levels": {
+      "BEGN": "Experimental synchronization marker (BEGN)",
+      "CH00": "Literary chapter/section stimulus onset marker (CH00) during Little Prince or Garnett Dream run",
+      "CH01": "Literary chapter/section stimulus onset marker (CH01) during Little Prince or Garnett Dream run",
+      "CH02": "Literary chapter/section stimulus onset marker (CH02) during Little Prince or Garnett Dream run",
+      "CH03": "Literary chapter/section stimulus onset marker (CH03) during Little Prince or Garnett Dream run",
+      "CH04": "Literary chapter/section stimulus onset marker (CH04) during Little Prince or Garnett Dream run",
+      "CH05": "Literary chapter/section stimulus onset marker (CH05) during Little Prince or Garnett Dream run",
+      "CH06": "Literary chapter/section stimulus onset marker (CH06) during Little Prince or Garnett Dream run",
+      "CH07": "Literary chapter/section stimulus onset marker (CH07) during Little Prince or Garnett Dream run",
+      "CH08": "Literary chapter/section stimulus onset marker (CH08) during Little Prince or Garnett Dream run",
+      "CH09": "Literary chapter/section stimulus onset marker (CH09) during Little Prince or Garnett Dream run",
+      "CH10": "Literary chapter/section stimulus onset marker (CH10) during Little Prince or Garnett Dream run",
+      "CH11": "Literary chapter/section stimulus onset marker (CH11) during Little Prince or Garnett Dream run",
+      "CH12": "Literary chapter/section stimulus onset marker (CH12) during Little Prince or Garnett Dream run",
+      "CH13": "Literary chapter/section stimulus onset marker (CH13) during Little Prince or Garnett Dream run",
+      "CH14": "Literary chapter/section stimulus onset marker (CH14) during Little Prince or Garnett Dream run",
+      "CH15": "Literary chapter/section stimulus onset marker (CH15) during Little Prince or Garnett Dream run",
+      "CH16": "Literary chapter/section stimulus onset marker (CH16) during Little Prince or Garnett Dream run",
+      "CH17": "Literary chapter/section stimulus onset marker (CH17) during Little Prince or Garnett Dream run",
+      "CH18": "Literary chapter/section stimulus onset marker (CH18) during Little Prince or Garnett Dream run",
+      "CH19": "Literary chapter/section stimulus onset marker (CH19) during Little Prince or Garnett Dream run",
+      "CH20": "Literary chapter/section stimulus onset marker (CH20) during Little Prince or Garnett Dream run",
+      "CH21": "Literary chapter/section stimulus onset marker (CH21) during Little Prince or Garnett Dream run",
+      "CH22": "Literary chapter/section stimulus onset marker (CH22) during Little Prince or Garnett Dream run",
+      "CH23": "Literary chapter/section stimulus onset marker (CH23) during Little Prince or Garnett Dream run",
+      "CH24": "Literary chapter/section stimulus onset marker (CH24) during Little Prince or Garnett Dream run",
+      "CH25": "Literary chapter/section stimulus onset marker (CH25) during Little Prince or Garnett Dream run",
+      "CH26": "Literary chapter/section stimulus onset marker (CH26) during Little Prince or Garnett Dream run",
+      "CH27": "Literary chapter/section stimulus onset marker (CH27) during Little Prince or Garnett Dream run",
+      "IBEG": "Experimental block/instruction beginning marker",
+      "IEND": "Experimental block/instruction ending marker",
+      "ROWE": "Text row/line presentation offset marker during naturalistic reading/listening",
+      "ROWS": "Text row/line presentation onset marker during naturalistic reading/listening",
+      "net": "Experimental synchronization marker (net)"
+    },
+    "LongName": "Event category"
+  }
+}
