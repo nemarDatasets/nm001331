@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ChineseEEG-2:An EEG Dataset for Multimodal Semantic Alignment and Neural Decoding during Reading and Listening",
-  "description": "ChineseEEG-2 is a raw 128-channel scalp EEG dataset for studying multimodal semantic alignment and neural decoding during Chinese reading and listening. It contains BrainVision recordings from 12 participants: 8 in a passive listening cohort and 4 in a reading aloud cohort. Stimuli were two Chinese literary works, The Little Prince and Garnett Dream. This BIDS conversion covers 427 continuous runs totaling about 46.5 hours.",
-  "methods_description": "EEG was recorded with an EGI HydroCel Geodesic Sensor Net with 128 channels. Passive listening runs were sampled at 1000 Hz and reading aloud runs at 250 Hz. Participants listened to or read aloud passages from two Chinese novels, and per-session 3D electrode positions are provided. Recordings were converted to BIDS and de-identified by removing acquisition dates and BrainVision comment blocks.",
+  "description": "ChineseEEG-2 is a BIDS conversion of raw 128-channel scalp EEG recordings from 12 participants who either listened to (8 participants) or read aloud (4 participants) two Chinese literary works, The Little Prince and Garnett Dream. The dataset supports research on multimodal semantic alignment and neural decoding during reading and listening. It contains 427 continuous BrainVision runs, with a total duration of about 46.5 hours measured from the recording headers.",
+  "methods_description": "Raw EEG was recorded with a 128-channel EGI HydroCel Geodesic Sensor Net in BrainVision format. Passive listening runs were sampled at 1000 Hz and reading aloud runs at 250 Hz, with per-session 3D electrode positions in the CapTrak space. Participants either listened to or read aloud passages from two Chinese literary works. Conversion to BIDS included de-identification (removal of date stamps) and sidecar harmonization, while the binary signal files were left unmodified.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,12 +32,13 @@
       "term": "EEG"
     },
     {
-      "term": "Reading",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D011932"
+      "term": "Reading"
     },
     {
       "term": "Language"
+    },
+    {
+      "term": "Auditory perception"
     },
     {
       "term": "neural decoding"
@@ -47,9 +48,6 @@
     },
     {
       "term": "Chinese"
-    },
-    {
-      "term": "naturalistic listening"
     }
   ],
   "related_identifiers": [
@@ -97,5 +95,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "5e77f5c4bd87c5662a38a26bf68d08e9689e896174ee8323a3ce681cd3cd4c5a"
+  "source_hash": "2c497c41d285be149da5f6d02eda51d03e9bd6be5728f35740506e969155fe7e"
 }
