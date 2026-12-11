@@ -36,5 +36,6 @@
       "Name": "nemar-digestion-framework ChineseEEG-2 BIDS curator",
       "Description": "Unified the 12 raw BrainVision participant archives (PassiveListening sub-01..sub-08, ReadingAloud sub-f1, sub-f2, sub-m1, sub-m2) of Science Data Bank 10.57760/sciencedb.CHNNeuro.00001 Version V2 into one BIDS root and scrubbed acquisition dates; see source_inventory.tsv and source_runs.tsv."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001331"
 }
