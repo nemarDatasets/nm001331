@@ -2,20 +2,39 @@
 
 ## Overview
 
-**ChineseEEG-2** (`doi:10.57760/sciencedb.20611` `V2`, `CC0-1.0`; Chen et al., *Scientific Data*, 2026, `10.1038/s41597-025-06466-8`) provides `128`-channel high-density scalp electroencephalography (`EEG`, `Electrical Geodesics, Inc. [EGI]` `128`-channel `HydroCel Geodesic Sensor Net`) with individual `CapTrak`-coordinate 3D digitized electrode positions recorded from all `12` healthy native Chinese-speaking adults (`8` female, `4` male; ages `18–25` years, right-handed) across `427` long-form naturalistic language runs totaling **`46.5335` header-measured hours** (`28.1907` hours across `283` `1,000 Hz` `task-lis` Passive Listening runs [`sub-01`–`sub-08`] and `18.3425` hours across `144` `250 Hz` `task-reading` Reading Aloud runs [`sub-f1`, `sub-f2`, `sub-m1`, `sub-m2`]; Chen et al. report `~32.4` hours of trimmed formal narration [`~21.6 h` PL + `~10.8 h` RA] excluding pre/post-run buffer, practice preface, and inter-passage intervals) of two complete literary works in Chinese (*The Little Prince* [`ses-littleprince`] and *Garnett Dream* [`ses-garnettdream`], `46,591` characters total).
+This NEMAR deposit is a BIDS conversion of the **raw 128-channel scalp EEG recordings** of ChineseEEG-2 (Chen et al.). It contains the raw BrainVision recordings of all 12 participants: 8 in the Passive Listening cohort (`task-lis`, `sub-01` to `sub-08`) and 4 in the Reading Aloud cohort (`task-reading`, `sub-f1`, `sub-f2`, `sub-m1`, `sub-m2`). Stimuli were two Chinese literary works, *The Little Prince* (`ses-littleprince`) and *Garnett Dream* (`ses-garnettdream`). The upstream preprocessed and filtered derivatives, stimulus texts and language-model embeddings are not included.
 
-## Cohort, Dual Sampling-Rate Protocol, and Upstream ScienceDB V2 Inventory
+- Recordings: 427 continuous runs (283 `task-lis` runs at 1000 Hz; 144 `task-reading` runs at 250 Hz), 128 EEG channels per run (EGI HydroCel Geodesic Sensor Net 128), with per-session 3D electrode positions (`*_space-CapTrak_electrodes.tsv`, `*_coordsystem.json`) as provided upstream.
+- Duration measured from the recording headers: 46.53 h in total (28.19 h `task-lis`, 18.34 h `task-reading`). Chen et al. report about 32.4 h of task data (about 21.6 h listening and 10.8 h reading); the header-measured total is larger because each run file also contains the periods before, between and after the text passages.
+- Runs per participant: 36 for `sub-01` to `sub-04` and for each Reading Aloud participant, 35 for `sub-05`, `sub-07` and `sub-08`, 34 for `sub-06`, exactly as present in the upstream archives.
+- `participants.tsv` gives only the BIDS label, sex, handedness and task cohort.
 
-- **Complete 12-participant cohort (`12` distinct participants, `427` runs) & dual sampling rates (`1,000 Hz` PL vs `250 Hz` RA)**: Upstream ScienceDB V2 organizes `ChineseEEG-2` into two BIDS subtrees by task modality (`PassiveListening/sub-01..sub-08` and `ReadingAloud/sub-f1, sub-f2, sub-m1, sub-m2`). Per Chen et al. (Methods — EEG data collection), `128`-channel EGI `HydroCel Geodesic Sensor Net` EEG was acquired under dual sampling-rate protocols: Reading Aloud (`task-reading`, `4` participants, `144` runs, `18.3425 h` raw duration / `~10.8 h` active reading) was sampled at **`250 Hz`**, whereas Passive Listening (`task-lis`, `8` participants, `283` runs, `28.1907 h` raw duration / `~21.6 h` active listening) was sampled at **`1,000 Hz`**. Because the two cohorts comprise `12` distinct participants with non-overlapping BIDS subject identifiers, all `12` raw BrainVision participant trees are unified here into a single BIDS root with `task_cohort` (`passive_listening` vs `reading_aloud`) recorded in `participants.tsv`. (`sub-04` in the PL cohort completed `5` runs due to a mid-run interruption documented in the paper.)
-- **De-identification & non-EEG companion artifacts**: BrainVision `[Comment]` blocks, `New Segment` calendar timestamps, and `*_scans.tsv` `acq_time` values were scrubbed to `n/a` while preserving all CapTrak 3D sensor coordinates (`*_space-CapTrak_electrodes.tsv` / `*_coordsystem.json`) and `124853` synchronized passage/chapter event markers (`BEGN` (`149`), `CH00` (`2`), `CH01` (`58`), `CH02` (`66`), `CH03` (`82`), `CH04` (`49`), `CH05` (`56`), `CH06` (`48`), `CH07` (`48`), `CH08` (`35`), `CH09` (`49`), `CH10` (`29`), `CH11` (`41`), `CH12` (`40`), `CH13` (`23`), `CH14` (`23`), `CH15` (`8`), `CH16` (`8`), `CH17` (`8`), `CH18` (`8`)). Preprocessed `250 Hz` derivatives (`PassiveListening/derivatives`, `ReadingAloud/derivatives`), pretrained language-model embeddings (`materials&embeddings`), and separate `emotion_encoder` model weights remain available at `doi:10.57760/sciencedb.20611` (`V2`).
+## Source release
 
-## Ethics and Provenance
+- Upstream dataset: Sitong Chen, Beiqianyi Li, Cuilin He, Dongyang Li, Mingyang Wu, Xinke Shen, Song Wang, Xuetao Wei, Xindi Wang, Haiyan Wu, Quanying Liu. *ChineseEEG-2:An EEG Dataset for Multimodal Semantic Alignment and Neural Decoding during Reading and Listening*. Science Data Bank, **Version V2**, DOI [10.57760/sciencedb.CHNNeuro.00001](https://doi.org/10.57760/sciencedb.CHNNeuro.00001), record https://www.scidb.cn/en/detail?dataSetId=cf79be5a415c488b9ebbee97e77a2f16&version=V2 . Licence: CC0 1.0.
+- Science Data Bank assigns one DOI to this record for all of its versions. The V2 page gives this DOI and the version "V2" in its own citation. Version V2 lists 46 files (102,852,792,285 bytes).
+- Only the 12 raw participant archives of V2 were converted (`ChineseEEG-2/PassiveListening/sub-01.zip` to `sub-08.zip` and `ChineseEEG-2/ReadingAloud/sub-f1.zip`, `sub-f2.zip`, `sub-m1.zip`, `sub-m2.zip`). They were downloaded by their V2 Science Data Bank file identifiers.
+- The legacy record DOI 10.57760/sciencedb.20611 (also labelled V2) is **not** the source. Its description says it is no longer maintained and points to 10.57760/sciencedb.CHNNeuro.00001. Its raw participant archives have different MD5 checksums from the converted release, and two of them also differ in size.
+- Companion article: Chen et al., *Scientific Data* 13, 148, https://doi.org/10.1038/s41597-025-06466-8 . The article cites 10.57760/sciencedb.CHNNeuro.00001 as its data record.
 
-- **Ethics Approval** (`10.1038/s41597-025-06466-8`, Methods — Participants and Task Overview): "All participants have given their written informed consent to participate in the research and for their data to be shared. This study complied with the Declaration of Helsinki and was approved by the Institutional Review Board of the University of Macau (Approval No. BSERE20 − APP011 − ICI)."
-- **Source Dataset (version-pinned ScienceDB V2)**: https://www.scidb.cn/en/detail?dataSetId=cf79be5a415c488b9ebbee97e77a2f16&version=V2 (`10.57760/sciencedb.20611`, Version `V2`, `CC0-1.0`)
-- **Companion Publication**: https://doi.org/10.1038/s41597-025-06466-8
+## Source inventory
+
+- `source_inventory.tsv` lists the 46 files of the V2 release: path, Science Data Bank file identifier, size, MD5 and file-level CSTR as published by the repository, and the status of each file (`converted`, `not_copied` or `not_included`) with the reason.
+- `source_runs.tsv` maps each of the 427 BIDS `*_eeg.eeg` files to its member in the upstream V2 archive. It gives the member size and CRC-32 from the archive's central directory and the size of the deposited file. All 427 sizes match. The binary `.eeg` signal files were not modified.
+- Archive members that were not carried over: the per-run `*_events.json` files (427, which only contained generic column descriptions; replaced by the root `events.json`), and 35 `*_bad_channels.json` plus 35 `*_ica_components.json` files in the `sub-05` archive (preprocessing by-products, not raw BIDS files).
+- Both inventory files are listed in `.bidsignore`.
+
+## Changes made during conversion
+
+- The two upstream cohort trees (`PassiveListening`, `ReadingAloud`) were merged under one BIDS root. Their subject labels do not overlap, and `task_cohort` in `participants.tsv` records the cohort.
+- De-identification: the BrainVision `[Comment]` blocks and the `New Segment` date stamps in `.vmrk` files were removed, and `acq_time` in `*_scans.tsv` was set to `n/a`.
+- Sidecars: Manufacturer and model were set from the article. `PowerLineFrequency` was set to 50 where it was empty. Placeholder filter values in `*_channels.tsv` (a low cutoff of 0, or a high cutoff of 249 Hz or more) were set to `n/a`. Coordinate-system descriptions were added where upstream did not give them. These text files and the `.vhdr`/`.vmrk` files therefore differ from the upstream members. The `.eeg` signal files do not.
+- `events.tsv` files are those provided upstream. In `events.json`, `CHxx`, `ROWS` and `ROWE` are described as in the upstream README. The codes `BEGN`, `IBEG`, `IEND` and `net` are kept as raw codes marked "not documented upstream".
+
+## Ethics
+
+Quoted from Chen et al. (*Scientific Data*, 10.1038/s41597-025-06466-8): "All participants have given their written informed consent to participate in the research and for their data to be shared. This study complied with the Declaration of Helsinki and was approved by the Institutional Review Board of the University of Macau (Approval No. BSERE20 − APP011 − ICI)."
 
 ## Derivatives
 
-- `derivatives/neuralreport/`: Automated quality-control summary (`report.html` self-contained inline SVG, `summary.json`, `dataset_description.json`, `README.md`; 0 external image assets) generated by `nemar-digest neural-report` (`NeuralReport`).
-
+- `derivatives/neuralreport/`: an automated quality-control summary (`report.html` with inline SVG only, `summary.json`, `dataset_description.json`, `README.md`) produced by NeuralReport from the 427 runs.

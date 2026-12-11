@@ -2,7 +2,7 @@
   "Name": "ChineseEEG-2:An EEG Dataset for Multimodal Semantic Alignment and Neural Decoding during Reading and Listening",
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "License": "CC0-1.0",
   "Authors": [
     "Sitong Chen",
@@ -24,7 +24,7 @@
   "SourceDatasets": [
     {
       "URL": "https://www.scidb.cn/en/detail?dataSetId=cf79be5a415c488b9ebbee97e77a2f16&version=V2",
-      "DOI": "10.57760/sciencedb.20611",
+      "DOI": "10.57760/sciencedb.CHNNeuro.00001",
       "Version": "V2"
     }
   ],
@@ -34,7 +34,7 @@
   "GeneratedBy": [
     {
       "Name": "nemar-digestion-framework ChineseEEG-2 BIDS curator",
-      "Description": "Unified PassiveListening (8 subjects) and ReadingAloud (4 subjects) raw BrainVision BIDS subtrees from ScienceDB 10.57760/sciencedb.20611 V2 and scrubbed acquisition dates."
+      "Description": "Unified the 12 raw BrainVision participant archives (PassiveListening sub-01..sub-08, ReadingAloud sub-f1, sub-f2, sub-m1, sub-m2) of Science Data Bank 10.57760/sciencedb.CHNNeuro.00001 Version V2 into one BIDS root and scrubbed acquisition dates; see source_inventory.tsv and source_runs.tsv."
     }
   ]
 }

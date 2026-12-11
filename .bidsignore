@@ -2,3 +2,5 @@ code/
 sourcedata/
 derivatives/
 .nemar/
+source_inventory.tsv
+source_runs.tsv

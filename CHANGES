@@ -1,3 +1,8 @@
+1.0.2 2026-12-11
+  - Pinned the source to Science Data Bank 10.57760/sciencedb.CHNNeuro.00001 Version V2 (dataSetId cf79be5a415c488b9ebbee97e77a2f16): SourceDatasets DOI, URL and Version now refer to this one release, from which all 12 converted archives were downloaded. Earlier versions of this deposit cited the legacy record 10.57760/sciencedb.20611, which was not the source.
+  - Added source_inventory.tsv (the 46 V2 files with Science Data Bank file ID, size, MD5, CSTR and conversion status) and source_runs.tsv (427 runs mapped to their V2 archive members; every .eeg size matches). Both are listed in .bidsignore.
+  - README rewritten to describe the source release, the inventory and the exclusions. events.json now uses the upstream README meanings for CHxx/ROWS/ROWE and marks BEGN/IBEG/IEND/net as not documented upstream. Added .gitattributes so that text metadata stays in Git.
+
 1.0.1 2026-12-06
   - Corrected Manufacturer ("EGI") and ManufacturersModelName ("HydroCel Geodesic Sensor Net 128") across all 427 *_eeg.json sidecars per Chen et al. (2026), and reconciled README.md header-measured recording hours (46.5335 h across 427 raw runs vs ~32.4 h trimmed formal narration) and dual sampling rates (1000 Hz across 283 task-lis runs vs 250 Hz across 144 task-reading runs).
 
